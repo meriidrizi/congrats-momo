@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>you did it, momo</title>
+<meta name="claude:search" content="A handmade scrapbook-style congratulations page for finishing a final college assignment. The reader holds a button to hand in the assignment, gets a stamp, then unlocks a report card, treats to tap open, letters for the next chapter, a throw-your-cap confetti button and a keepsake diploma. Cream paper, gingham, kraft and navy check textures with handwritten fonts, like a digital card or love letter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Special+Elite&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#efe6d6;--red:#b3242b;--deep:#7a1c20;--navy:#2f3a68;--gold:#d9a93a;--ink:#3a2a22;--pink:#e9a0a6}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{color:var(--ink);font-family:'Gaegu',cursive;overflow-x:clip}
+body{background:#fbf8f2 radial-gradient(rgba(120,90,60,.06) 1px,transparent 1px);background-size:6px 6px}
+.wrap{max-width:460px;margin:0 auto;padding:28px 18px 80px;position:relative}
+.lined{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 34px,rgba(200,80,90,.45) 34px,rgba(200,80,90,.45) 36px,transparent 36px),repeating-linear-gradient(transparent 0 27px,rgba(90,110,160,.35) 27px 28px)}
+.gingham{background-color:#fff6f2;background-image:linear-gradient(90deg,rgba(179,36,43,.55) 50%,transparent 50%),linear-gradient(rgba(179,36,43,.55) 50%,transparent 50%);background-size:16px 16px}
+.navycheck{background-color:#e9e2cf;background-image:linear-gradient(90deg,rgba(47,58,104,.75) 50%,transparent 50%),linear-gradient(rgba(47,58,104,.75) 50%,transparent 50%);background-size:44px 44px}
+.stripes{background:repeating-linear-gradient(90deg,#2f3a68 0 7px,#e9e2cf 7px 15px)}
+.kraft{background-color:#ebe3d3;background-image:radial-gradient(rgba(110,90,60,.10) 1px,transparent 1.5px),radial-gradient(rgba(255,255,255,.5) 1px,transparent 1.5px);background-size:5px 5px,7px 7px}
+.leather{background-image:radial-gradient(rgba(0,0,0,.18) 1px,transparent 1.5px),radial-gradient(circle at 30% 20%,#8e2a2e,#6a1619 70%);background-size:4px 4px,100% 100%}
+.shadow{filter:drop-shadow(2px 4px 5px rgba(60,30,20,.22))}
+section{position:relative;margin:34px 0}
+h1,h2{font-family:'Caveat';font-weight:700;color:var(--deep);line-height:1.05}
+h1{font-size:52px}h2{font-size:36px;margin-bottom:6px}
+.typed{font-family:'Special Elite';font-size:13px;letter-spacing:1px;color:#7d6656}
+p.hand{font-size:22px;line-height:28px}
+.tape{position:absolute;width:90px;height:26px;background:rgba(233,160,166,.55);z-index:3;clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,2% 96%,0 50%)}
+.star{position:absolute;z-index:4}.star svg{width:100%;height:100%}
+.fade{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.fade.in{opacity:1;transform:none}.fade.in.tilt-l{transform:rotate(-1.5deg)}.fade.in.tilt-r{transform:rotate(1.2deg)}
+.nextbtn{display:block;margin:26px auto 0;border:none;cursor:pointer;padding:12px 26px;font-family:'Caveat';font-size:27px;color:var(--deep);background:#efe2c4;border-radius:4px;box-shadow:2px 4px 8px rgba(60,30,20,.2);animation:nudge 2s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1deg) translateY(-3px)}}
+.floaty{position:fixed;pointer-events:none;z-index:60;font-size:26px;animation:rise 2.6s ease-out forwards}
+@keyframes rise{to{transform:translateY(-75vh) rotate(var(--r));opacity:0}}
+button:focus-visible{outline:3px dashed var(--navy);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#cover{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:#fbf8f2;transition:opacity .8s,visibility .8s}
+#cover.gone{opacity:0;visibility:hidden}
+.envelope{position:relative;width:290px;height:200px;cursor:pointer;border:none;background:none;transition:transform .3s}
+.envelope:hover{transform:rotate(-2deg) scale(1.02)}
+.env-body{position:absolute;inset:0;border-radius:6px}
+.env-flap{position:absolute;left:0;right:0;top:0;height:120px;clip-path:polygon(0 0,100% 0,50% 100%);background:#e6dcc8;border-radius:6px 6px 0 0}
+.seal{position:absolute;left:50%;top:96px;transform:translate(-50%,-50%);width:58px;height:58px;z-index:2;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.08)}}
+.env-to{position:absolute;bottom:22px;width:100%;text-align:center;font-family:'Caveat';font-size:30px;color:var(--deep)}
+.tap{margin-top:26px;text-align:center;font-family:'Special Elite';font-size:13px;letter-spacing:2px;color:#9b7f6a}
+</style>
+<div id="cover">
+  <div>
+    <button class="envelope shadow" id="envelope" aria-label="open the envelope">
+      <div class="env-body kraft"></div>
+      <div class="env-flap"></div>
+      <svg class="seal" viewBox="0 0 60 60" aria-hidden="true">
+        <circle cx="30" cy="30" r="27" fill="#b3242b"/><circle cx="30" cy="30" r="21" fill="none" stroke="#8a1a20" stroke-width="2" stroke-dasharray="3 3"/>
+        <path d="M14 27 L30 19 L46 27 L30 35 Z" fill="#f3d6cf"/><path d="M21 31 v7 q9 6 18 0 v-7" fill="none" stroke="#f3d6cf" stroke-width="3"/><path d="M44 28 v9" stroke="#f3d6cf" stroke-width="2"/>
+      </svg>
+      <div class="env-to">for momo, the graduate ♡</div>
+    </button>
+    <div class="tap">TAP TO OPEN</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <style>
+  .submit{padding:22px 16px 20px}
+  .paper{position:relative;margin:14px auto 4px;width:86%;background:#fffdf8;padding:18px 16px 22px;transform:rotate(-1deg)}
+  .paper .ln{height:7px;border-radius:4px;background:#d9cfbd;margin:9px 0}
+  .paper .ttl{font-family:'Special Elite';font-size:14px;color:var(--navy)}
+  .stamp{position:absolute;right:6px;bottom:10px;font-family:'Special Elite';font-size:26px;color:var(--red);border:4px solid var(--red);border-radius:8px;padding:4px 10px;transform:rotate(-14deg) scale(2.4);opacity:0;transition:transform .35s cubic-bezier(.3,1.6,.6,1),opacity .2s;mix-blend-mode:multiply;letter-spacing:2px}
+  .stamp.on{opacity:.88;transform:rotate(-14deg) scale(1)}
+  .hold{position:relative;display:block;width:100%;margin-top:18px;border:none;cursor:pointer;padding:16px;border-radius:50px;font-family:'Caveat';font-size:28px;color:#fff;background:var(--navy);overflow:hidden;box-shadow:0 5px 0 #1d2547;touch-action:none;user-select:none;-webkit-user-select:none}
+  .hold span{position:relative;z-index:1}
+  .hold i{position:absolute;inset:0;width:0;background:var(--red)}
+  #submsg{min-height:30px;text-align:center;font-family:'Caveat';font-size:24px;color:var(--deep);margin-top:10px}
+  </style>
+  <section class="submit kraft shadow fade tilt-r">
+    <div class="tape" style="right:-12px;top:-6px;transform:rotate(18deg)"></div>
+    <h2>one last thing to hand in…</h2>
+    <div class="typed">hi momo ♡ your final assignment is sitting right here. press and hold the button to turn it in, officially</div>
+    <div class="paper shadow">
+      <div class="ttl">FINAL ASSIGNMENT · by momo</div>
+      <div class="ln" style="width:92%"></div><div class="ln" style="width:100%"></div><div class="ln" style="width:84%"></div><div class="ln" style="width:96%"></div><div class="ln" style="width:60%"></div>
+      <div class="stamp" id="stamp">DONE ✓</div>
+    </div>
+    <button class="hold" id="hold"><i id="fill"></i><span id="holdtxt">hold to submit 📎</span></button>
+    <div id="submsg"></div>
+  </section>
+
+  <div id="rest" style="display:none">
+
+  <style>
+  .hero{padding:26px 20px 30px}
+  .hero .bg1{position:absolute;left:-10px;top:30px;width:150px;height:220px;transform:rotate(-6deg)}
+  .hero .bg2{position:absolute;right:-14px;top:170px;width:170px;height:250px;transform:rotate(5deg)}
+  .hero .card{position:relative;z-index:2;margin:0 auto;width:90%;padding:22px 18px 18px;transform:rotate(-1.5deg)}
+  .bear{display:block;width:200px;margin:4px auto 0}
+  .bob{animation:bob 3s ease-in-out infinite;transform-origin:50% 90%}
+  @keyframes bob{50%{transform:rotate(2deg) translateY(-3px)}}
+  </style>
+  <section class="hero">
+    <div class="bg1 gingham torn shadow"></div>
+    <div class="bg2 navycheck torn shadow"></div>
+    <div class="star" style="left:4px;top:-6px;width:62px;height:62px;transform:rotate(-12deg)"></div>
+    <div class="star" style="right:10px;top:40px;width:40px;height:40px;transform:rotate(14deg)"></div>
+    <div class="card kraft torn shadow fade tilt-l">
+      <div class="typed">official announcement —</div>
+      <h1>you did it,<br>momo!!</h1>
+      <svg class="bear bob" viewBox="0 0 200 220" aria-label="a little bear in a graduation cap holding a diploma">
+        <g stroke="#3a2a22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="72" cy="202" rx="22" ry="12" fill="#d9a77a"/><ellipse cx="128" cy="202" rx="22" ry="12" fill="#d9a77a"/>
+          <path d="M52 196 C40 150 60 120 100 120 C140 120 160 150 148 196 Z" fill="#c98a5a"/>
+          <ellipse cx="100" cy="170" rx="28" ry="24" fill="#ecd0ac" stroke="none"/>
+          <circle cx="58" cy="58" r="18" fill="#c98a5a"/><circle cx="142" cy="58" r="18" fill="#c98a5a"/>
+          <ellipse cx="100" cy="88" rx="52" ry="44" fill="#c98a5a"/>
+          <ellipse cx="100" cy="104" rx="22" ry="16" fill="#ecd0ac"/>
+          <path d="M70 84 q7 -7 14 0" fill="none"/><path d="M116 84 q7 -7 14 0" fill="none"/>
+          <ellipse cx="100" cy="98" rx="7" ry="5" fill="#3a2a22"/>
+          <path d="M100 103 v5 M90 110 q10 9 20 0" fill="none"/>
+          <!-- cap -->
+          <path d="M100 24 L160 44 L100 64 L40 44 Z" fill="#2f3a68"/>
+          <path d="M70 54 v14 q30 12 60 0 v-14" fill="#2f3a68"/>
+          <path d="M100 44 L152 50 v26" fill="none" stroke="#d9a93a" stroke-width="3"/>
+          <path d="M147 74 l5 14 l5 -14 z" fill="#d9a93a" stroke="#a87a1e"/>
+          <!-- diploma -->
+          <rect x="70" y="150" width="62" height="20" rx="10" fill="#fbf3e2"/>
+          <path d="M98 150 v20 M104 150 v20" stroke="#b3242b" stroke-width="4"/>
+          <path d="M62 156 q6 10 14 6" fill="none"/><path d="M140 156 q-6 10 -14 6" fill="none"/>
+        </g>
+        <ellipse cx="66" cy="104" rx="9" ry="6" fill="#e9a0a6" opacity=".8"/><ellipse cx="134" cy="104" rx="9" ry="6" fill="#e9a0a6" opacity=".8"/>
+      </svg>
+      <div class="typed" style="text-align:center;margin-top:2px">(merbear, extremely proud, slightly emotional)</div>
+      <p class="hand" style="text-align:center;margin-top:8px">your very last college assignment is done. all those late nights and all that work, and you pushed through every single one. i'm so, so proud of you ♡</p>
+    </div>
+  </section>
+
+  <style>
+  .report{padding:22px 18px 20px 46px}
+  .report table{width:100%;border-collapse:collapse;margin-top:8px;font-size:21px}
+  .report td{padding:3px 0;line-height:24px;vertical-align:top}
+  .report td:last-child{text-align:right;font-family:'Caveat';font-size:28px;color:var(--red);white-space:nowrap;padding-left:10px}
+  .report .sig{margin-top:12px;font-family:'Caveat';font-size:24px;color:var(--navy);text-align:right}
+  </style>
+  <section class="report lined torn shadow fade tilt-l">
+    <div class="star" style="right:-10px;top:-20px;width:50px;height:50px;transform:rotate(18deg)"></div>
+    <h2 style="margin-left:-20px">your report card</h2>
+    <div class="typed" style="margin-left:-20px">graded by a very unbiased teacher</div>
+    <table>
+      <tr><td>hard work</td><td>A+</td></tr>
+      <tr><td>late nights survived</td><td>too many</td></tr>
+      <tr><td>not giving up</td><td>A+</td></tr>
+      <tr><td>still being cute while stressed</td><td>A++</td></tr>
+      <tr><td>making me proud</td><td>off the charts</td></tr>
+    </table>
+    <div class="sig">teacher's note: graduated with honours from my heart ♡</div>
+  </section>
+
+  <style>
+  .treats{padding:24px 16px}
+  .items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+  .item{background:#fffaf2;border:none;border-radius:4px;padding:14px 8px 10px;cursor:pointer;font-family:'Gaegu';font-size:19px;color:var(--ink);text-align:center;transition:transform .2s}
+  .item:nth-child(odd){transform:rotate(-2deg)}.item:nth-child(even){transform:rotate(2deg)}
+  .item:hover,.item.on{transform:rotate(0) scale(1.05)}
+  .item.on{background:#fde9e7}
+  .item .emo{font-size:38px;display:block}
+  .note-out{min-height:64px;margin-top:18px;padding:12px 14px 12px 44px;font-size:21px;line-height:28px;opacity:0;transform:translateY(6px);transition:all .35s}
+  .note-out.show{opacity:1;transform:none}
+  </style>
+  <section class="treats gingham torn shadow fade tilt-r">
+    <div class="kraft torn" style="padding:18px 14px 20px">
+      <div class="tape" style="left:-14px;top:-8px;transform:rotate(-20deg)"></div>
+      <h2>things you've earned</h2>
+      <div class="typed">tap each one ↓</div>
+      <div class="items">
+        <button class="item shadow" data-msg="sleep. a full night of it. no alarms, no deadlines, no 'just one more paragraph' 😴"><span class="emo">😴</span>sleep</button>
+        <button class="item shadow" data-msg="a celebration dinner, your pick of restaurant, and yes, margaritas are included 🍹"><span class="emo">🍹</span>dinner</button>
+        <button class="item shadow" data-msg="your playlist on full volume. a victory soundtrack for a victory day 🎧"><span class="emo">🎧</span>music</button>
+        <button class="item shadow" data-msg="a 1v1 rematch. you've been busy, so i'll pretend i'm rusty too… maybe 😏🏀"><span class="emo">🏀</span>a 1v1</button>
+        <button class="item shadow" data-msg="a lazy day doing absolutely nothing, completely guilt free. you've earned every minute."><span class="emo">🛋️</span>a lazy day</button>
+        <button class="item shadow" data-msg="one (1) very long, very proud hug from merbear. redeemable immediately ♡"><span class="emo">🤍</span>a hug</button>
+      </div>
+      <div class="note-out lined torn" id="noteOut"></div>
+    </div>
+  </section>
+
+  <style>
+  .envs{display:flex;gap:12px;overflow-x:auto;padding:10px 4px 16px;scroll-snap-type:x mandatory}
+  .ow{flex:0 0 170px;height:210px;scroll-snap-align:center;perspective:800px;cursor:pointer;border:none;background:none;font:inherit;color:inherit}
+  .ow .inner{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+  .ow.flip .inner{transform:rotateY(180deg)}
+  .ow .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;padding:16px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+  .ow .front{color:#fff}.ow .front .typed{color:rgba(255,255,255,.85)}
+  .ow .front b{font-family:'Caveat';font-size:30px;line-height:1;margin-top:6px}
+  .ow .back{transform:rotateY(180deg);font-size:19px;line-height:24px}
+  .swipe{font-family:'Special Elite';font-size:11px;color:#a08a78;text-align:right;letter-spacing:1px}
+  </style>
+  <section class="fade">
+    <h2>for the next chapter…</h2>
+    <div class="swipe">SWIPE → TAP TO OPEN</div>
+    <div class="envs">
+      <button class="ow shadow"><div class="inner">
+        <div class="face front leather"><span class="typed">open when</span><b>you miss having a deadline</b></div>
+        <div class="face back lined">you don't. trust me. go take a nap instead xp</div>
+      </div></button>
+      <button class="ow shadow"><div class="inner">
+        <div class="face front navycheck"><span class="typed" style="background:#2f3a68;padding:2px 6px">open when</span><b style="background:#2f3a68;padding:2px 6px">you doubt yourself</b></div>
+        <div class="face back kraft">remember this week. you finished something really hard. you can do the next hard thing too.</div>
+      </div></button>
+      <button class="ow shadow"><div class="inner">
+        <div class="face front gingham"><span class="typed" style="background:#fff6f2;color:#7a1c20;padding:2px 6px">open when</span><b style="background:#fff6f2;color:#7a1c20;padding:2px 6px">you're scared of what's next</b></div>
+        <div class="face back lined">that's normal. whatever comes next, you won't be figuring it out alone. i'm right here 😌</div>
+      </div></button>
+      <button class="ow shadow"><div class="inner">
+        <div class="face front stripes"><b style="background:#e9e2cf;color:#2f3a68;padding:4px 8px">you want to celebrate again</b></div>
+        <div class="face back kraft">always yes. new restaurant, margaritas, and me telling everyone how proud i am 🍹♡</div>
+      </div></button>
+    </div>
+  </section>
+
+  <style>
+  .caps{text-align:center;padding:30px 10px 10px}
+  .capbtn{margin-top:14px;border:none;cursor:pointer;padding:16px 34px;font-family:'Caveat';font-size:30px;color:#fff;background:var(--red);border-radius:50px;box-shadow:0 5px 0 var(--deep);transition:transform .1s,box-shadow .1s}
+  .capbtn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--deep)}
+  #capcount{margin-top:12px;font-family:'Special Elite';font-size:13px;color:#7d6656;min-height:18px}
+  </style>
+  <section class="caps fade">
+    <h2>throw your cap!</h2>
+    <div class="typed">as many times as you want, you earned it</div>
+    <button class="capbtn" id="capbtn">throw it 🎓</button>
+    <div id="capcount"></div>
+  </section>
+
+  <style>
+  .diploma{margin:36px auto 0;max-width:360px;padding:10px;background:var(--navy);transform:rotate(-1.5deg)}
+  .diploma .in{border:2px solid var(--gold);background:#fbf3e2;padding:22px 18px 18px;text-align:center}
+  .diploma .typed{color:var(--navy)}
+  .diploma b{display:block;font-family:'Caveat';font-size:46px;color:var(--deep);line-height:1;margin:8px 0}
+  .diploma p{font-size:20px;line-height:24px}
+  .diploma .foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px}
+  .diploma .foot span{font-family:'Caveat';font-size:22px;color:var(--navy);border-top:1.5px solid var(--navy);padding-top:2px}
+  .diploma svg{width:58px;height:58px}
+  footer{text-align:center;font-family:'Caveat';font-size:24px;color:var(--deep);margin-top:40px}
+  </style>
+  <div class="diploma shadow fade">
+    <div class="in">
+      <div class="typed">THE UNIVERSITY OF MERBEAR</div>
+      <div class="typed" style="margin-top:6px">hereby awards</div>
+      <b>momo</b>
+      <p>a degree in working really, really hard, with highest honours in making me proud</p>
+      <div class="foot">
+        <span>♡ merbear, dean</span>
+        <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" fill="#b3242b"/><circle cx="30" cy="30" r="20" fill="none" stroke="#f3d6cf" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M30 42 C14 31 18 19 25 19 C28 19 30 22 30 24 C30 22 32 19 35 19 C42 19 46 31 30 42Z" fill="#f3d6cf"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <footer class="fade">— so proud of you. love, merbear ♡</footer>
+  </div>
+</div>
+
+<script>
+{
+  const starSVG=`<svg viewBox="0 0 100 100"><defs><radialGradient id="g" cx="40%" cy="35%"><stop offset="0" stop-color="#f6dc8a"/><stop offset=".6" stop-color="#d9a93a"/><stop offset="1" stop-color="#a87a1e"/></radialGradient></defs><path d="M50 4 L62 36 L96 38 L70 60 L79 94 L50 75 L21 94 L30 60 L4 38 L38 36 Z" fill="url(#g)" stroke="#a87a1e" stroke-width="2" stroke-linejoin="round"/></svg>`;
+  document.querySelectorAll('.star').forEach(s=>s.innerHTML=starSVG);
+
+  function tear(el){
+    const pts=[],n=22,j=()=>(Math.random()*1.6).toFixed(2);
+    for(let i=0;i<=n;i++)pts.push(`${(i/n*100).toFixed(1)}% ${j()}%`);
+    for(let i=1;i<=n;i++)pts.push(`${100-j()}% ${(i/n*100).toFixed(1)}%`);
+    for(let i=n-1;i>=0;i--)pts.push(`${(i/n*100).toFixed(1)}% ${100-j()}%`);
+    for(let i=n-1;i>0;i--)pts.push(`${j()}% ${(i/n*100).toFixed(1)}%`);
+    el.style.clipPath=`polygon(${pts.join(',')})`;
+  }
+  document.querySelectorAll('.torn').forEach(tear);
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.15});
+  const cover=document.getElementById('cover');
+  document.getElementById('envelope').addEventListener('click',()=>{
+    burst(innerWidth/2,innerHeight/2,14);
+    cover.classList.add('gone');
+    setTimeout(()=>document.querySelectorAll('.fade').forEach(el=>io.observe(el)),300);
+  });
+
+  function burst(x,y,n,set){
+    const em=set||['❤️','♡','✦','💌','🤍'];
+    for(let i=0;i<n;i++){
+      const s=document.createElement('span');
+      s.className='floaty';
+      s.textContent=em[Math.floor(Math.random()*em.length)];
+      s.style.left=(x+(Math.random()-.5)*180)+'px';
+      s.style.top=(y+(Math.random()-.5)*40)+'px';
+      s.style.color='#b3242b';
+      s.style.setProperty('--r',((Math.random()-.5)*80)+'deg');
+      s.style.animationDelay=(Math.random()*.3)+'s';
+      document.body.appendChild(s);
+      setTimeout(()=>s.remove(),3200);
+    }
+  }
+
+  // hold to submit
+  const hold=document.getElementById('hold'),fill=document.getElementById('fill'),txt=document.getElementById('holdtxt'),msg=document.getElementById('submsg');
+  const DUR=1600;let start=0,raf=0,done=false;
+  const nudges=["keep holding…","almost there…","don't let go!!"];
+  function step(now){
+    const p=Math.min((now-start)/DUR,1);
+    fill.style.width=(p*100)+'%';
+    msg.textContent=nudges[Math.min(Math.floor(p*3),2)];
+    if(p>=1)return finish();
+    raf=requestAnimationFrame(step);
+  }
+  function down(e){if(done)return;e.preventDefault();start=performance.now();raf=requestAnimationFrame(step)}
+  function up(){if(done)return;cancelAnimationFrame(raf);fill.style.width='0';if(start)msg.textContent='hold it a little longer ♡';start=0}
+  hold.addEventListener('pointerdown',down);
+  ['pointerup','pointerleave','pointercancel'].forEach(t=>hold.addEventListener(t,up));
+  hold.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat&&!start)down(e)});
+  hold.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')up()});
+  function finish(){
+    done=true;
+    document.getElementById('stamp').classList.add('on');
+    txt.textContent='submitted ✓';
+    msg.textContent="SUBMITTED. that's it. you're officially done!! 🎉";
+    const r=hold.getBoundingClientRect();
+    burst(r.left+r.width/2,r.top,22,['🎉','🎓','✦','♡','⭐']);
+    unlock();
+  }
+
+  // treats
+  const out=document.getElementById('noteOut');
+  document.querySelectorAll('.item').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.item').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');out.classList.remove('show');
+    setTimeout(()=>{out.textContent=b.dataset.msg;tear(out);out.classList.add('show')},150);
+  }));
+
+  document.querySelectorAll('.ow').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('flip')));
+
+  // caps
+  let caps=0;
+  const lines=["cap thrown! 🎓","again!!","woohoo!","the crowd goes wild","okay graduate, we get it 😌","you can never celebrate too much"];
+  document.getElementById('capbtn').addEventListener('click',e=>{
+    caps++;
+    const r=e.currentTarget.getBoundingClientRect();
+    burst(r.left+r.width/2,r.top,12,['🎓','🎉','✦','⭐','♡']);
+    document.getElementById('capcount').textContent=`${caps} cap${caps>1?'s':''} thrown · ${lines[Math.min(caps-1,lines.length-1)]}`;
+  });
+
+  function unlock(){
+    const r=document.getElementById('rest');
+    setTimeout(()=>{
+      const kids=[...r.children].filter(k=>k.tagName!=='STYLE');
+      const steps=[[kids[0]],[kids[1]],[kids[2]],[kids[3]],[kids[4]],[kids[5],kids[6]]];
+      const labels=["see your report card 📝","you've earned some things →","some letters for what's next 💌","time to celebrate →","one last thing ♡"];
+      kids.forEach(k=>k.style.display='none');
+      r.style.display='block';
+      let i=0;
+      const btn=document.createElement('button');btn.className='nextbtn';
+      function show(n){
+        steps[n].forEach(el=>{
+          el.style.display='';
+          el.querySelectorAll('.torn').forEach(tear);if(el.classList.contains('torn'))tear(el);
+          (el.classList.contains('fade')?[el]:[]).concat([...el.querySelectorAll('.fade')]).forEach(f=>io.observe(f));
+        });
+        const lastEl=steps[n][steps[n].length-1];
+        if(n<steps.length-1){btn.textContent=labels[n];lastEl.after(btn)}else btn.remove();
+        setTimeout(()=>steps[n][0].scrollIntoView({behavior:'smooth',block:'start'}),250);
+      }
+      btn.addEventListener('click',()=>{i++;show(i)});
+      show(0);
+    },1600);
+  }
+}
+</script>
+</body>
+</html>
